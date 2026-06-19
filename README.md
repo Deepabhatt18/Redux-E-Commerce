@@ -6,7 +6,7 @@ A fully responsive E-Commerce Single Page Application (SPA) built with React and
 
 ## Live Demo
 
-> 
+> https://redux-e-commerce-olive.vercel.app/
 
 ---
 
